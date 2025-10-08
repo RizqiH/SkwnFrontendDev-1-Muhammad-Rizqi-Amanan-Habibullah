@@ -1247,14 +1247,18 @@ main {
 
 .footer-content {
     display: flex;
-    gap: 84px;
+    justify-content: space-between;
+    gap: 120px;
 }
 
 .footer-brand {
     max-width: 504px;
+    display: flex;
+    flex-direction: column;
 }
 
 .footer-brand .logo {
+    display: block;
     margin-bottom: 25px;
 }
 
@@ -1274,11 +1278,13 @@ main {
     font-size: 16px;
     line-height: 19px;
     color: #667085;
+    margin-top: auto;
 }
 
 .footer-links {
     display: flex;
-    gap: 52px;
+    gap: 80px;
+    flex-shrink: 0;
 }
 
 .footer-column h4 {
