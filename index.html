@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dekoor - Furniture Store</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="page-header">
+        <div class="header-container">
+            <a href="index.html" class="logo">
+                <img src="images/logo.png" alt="Dekoor Logo">
+            </a>
+            
+            <nav class="top-nav">
+                <a href="pages/about.html">About us</a>
+                <div class="nav-dropdown">
+                    <a href="pages/furniture.html">Furniture <span class="arrow-down">▼</span></a>
+                    <div class="dropdown-menu">
+                        <a href="pages/furniture.html?category=sofa">Sofas</a>
+                        <a href="pages/furniture.html?category=bed">Beds</a>
+                        <a href="pages/furniture.html?category=chair">Chairs</a>
+                        <a href="pages/furniture.html?category=table">Tables</a>
+                    </div>
+                </div>
+                <a href="pages/partnerships.html">Partnerships</a>
+                <a href="pages/contact.html">Contact</a>
+            </nav>
+            
+            <div class="header-actions">
+                <button class="btn-signup">Sign Up</button>
+                <button class="btn-cart">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                        <path d="M6 2L3 6V20C3 20.5304 3.21071 21.0391 3.58579 21.4142C3.96086 21.7893 4.46957 22 5 22H19C19.5304 22 20.0391 21.7893 20.4142 21.4142C20.7893 21.0391 21 20.5304 21 20V6L18 2H6Z" stroke="#E5F1B5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M3 6H21" stroke="#E5F1B5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M16 10C16 11.0609 15.5786 12.0783 14.8284 12.8284C14.0783 13.5786 13.0609 14 12 14C10.9391 14 9.92172 13.5786 9.17157 12.8284C8.42143 12.0783 8 11.0609 8 10" stroke="#E5F1B5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </button>
+            </div>
+            
+            <button class="btn-hamburger">
+                <img src="images/gg_menu-left.png" alt="Menu">
+            </button>
+        </div>
+    </header>
+
+    <div class="mobile-menu">
+        <div class="mobile-menu-header">
+            <button class="btn-close-menu">&times;</button>
+        </div>
+        <nav class="mobile-nav">
+            <a href="pages/about.html">About us</a>
+            <a href="pages/furniture.html">Furniture</a>
+            <a href="pages/partnerships.html">Partnerships</a>
+            <a href="pages/contact.html">Contact</a>
+            <a href="#signup" class="nav-signup">Sign Up</a>
+        </nav>
+    </div>
+    <div class="mobile-menu-overlay"></div>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h1>The kind of furniture you have been looking for</h1>
+                <div class="hero-buttons">
+                    <button class="btn-primary">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <circle cx="11" cy="11" r="8" stroke="#553B33" stroke-width="2"/>
+                            <path d="M21 21L16.65 16.65" stroke="#553B33" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                        SEARCH CATALOG
+                    </button>
+                    <button class="btn-secondary">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <circle cx="12" cy="12" r="10" stroke="#553B33" stroke-width="2"/>
+                            <polygon points="10,8 16,12 10,16" fill="#553B33"/>
+                        </svg>
+                        WATCH VIDEOS
+                    </button>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="https://cdn.dummyjson.com/product-images/furniture/annibale-colombo-sofa/1.webp" alt="Featured Furniture">
+                <div class="product-overlay">
+                    <div class="product-price">$329</div>
+                    <h2 class="product-name">Featured Furniture</h2>
+                    <button class="btn-view-details">VIEW DETAILS →</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="why-choose">
+            <p class="section-label">WHY CHOOSE US?</p>
+            <h2>We care about details and the quality of our products</h2>
+            <div class="features">
+                <div class="feature">
+                    <div class="feature-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <circle cx="11" cy="11" r="8" stroke="#F4F4F4" stroke-width="2"/>
+                            <path d="M21 21L16.65 16.65" stroke="#F4F4F4" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <p>MANUFACTURED WITH QUALITY MATERIALS</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">
+                        <span class="feature-number">5</span>
+                    </div>
+                    <p>5 YEARS OF WARRANTY FOR EACH PROFUCT</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <rect x="2" y="7" width="20" height="14" rx="2" stroke="#F4F4F4" stroke-width="2"/>
+                            <path d="M16 21V5C16 3.89543 15.1046 3 14 3H10C8.89543 3 8 3.89543 8 5V21" stroke="#F4F4F4" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <p>20 YEARS OF EXPERTISE</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="partners">
+            <div class="partners-number">
+                <h2>25+</h2>
+                <p>PARTNERED BRANDS</p>
+            </div>
+            <div class="partners-logos">
+                <img src="images/Company logo (3).png" alt="Gusto" class="partner-logo">
+                <img src="images/Company logo (2).png" alt="Stripe" class="partner-logo">
+                <img src="images/Company logo (1).png" alt="Treehouse" class="partner-logo">
+                <img src="images/Company logo.png" alt="Upwork" class="partner-logo">
+            </div>
+        </section>
+
+        <section class="furniture-recommendations">
+            <div class="recommendations-images">
+                <div class="rec-image rec-small"></div>
+                <div class="rec-image rec-small"></div>
+                <div class="rec-image rec-large"></div>
+            </div>
+            <div class="recommendations-details">
+                <p class="section-label">Categories</p>
+                <h2>Furniture Sets Recommendations</h2>
+                <div class="category-accordion">
+                    <div class="accordion-item">
+                        <div class="accordion-header">Bedroom</div>
+                        <div class="accordion-content">
+                            <p>Create a peaceful and comfortable bedroom space for quality rest. Designed with premium materials for relaxation</p>
+                        </div>
+                    </div>
+                    <div class="accordion-item active">
+                        <div class="accordion-header">Living Room</div>
+                        <div class="accordion-content">
+                            <p>Enjoy a great living room aesthetics with your family Designs created for increased comfortability</p>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <div class="accordion-header">Home Office</div>
+                        <div class="accordion-content">
+                            <p>Boost your productivity with ergonomic furniture designed for modern home workspace. Functional and stylish</p>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <div class="accordion-header">Gaming Room</div>
+                        <div class="accordion-content">
+                            <p>Level up your gaming experience with comfortable furniture built for long gaming sessions. Performance meets style</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="best-seller">
+            <div class="section-header">
+                <div class="section-title">
+                    <p class="section-label">OUR PRODUCTS</p>
+                    <h2>This month's best seller</h2>
+                </div>
+                <button class="btn-see-more">SEE MORE</button>
+            </div>
+            <div class="products-carousel">
+                <div class="products-wrapper">
+                    <div class="product-card active" data-index="0">
+                        <div class="product-bg"></div>
+                        <div class="product-price">$329</div>
+                        <h3 class="product-name">Sofa Und</h3>
+                    </div>
+                    <div class="product-card" data-index="1">
+                        <div class="product-bg"></div>
+                        <div class="product-price">$329</div>
+                        <h3 class="product-name">Modern Chair</h3>
+                    </div>
+                    <div class="product-card" data-index="2">
+                        <div class="product-bg"></div>
+                        <div class="product-price">$329</div>
+                        <h3 class="product-name">Elegant Table</h3>
+                    </div>
+                    <div class="product-card" data-index="3">
+                        <div class="product-bg"></div>
+                        <div class="product-price">$329</div>
+                        <h3 class="product-name">Premium Shelf</h3>
+                    </div>
+                </div>
+                <button class="carousel-btn prev">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                        <path d="M15 18L9 12L15 6" stroke="#2F241F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </button>
+                <button class="carousel-btn next">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                        <path d="M9 18L15 12L9 6" stroke="#2F241F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </button>
+            </div>
+        </section>
+
+        <section class="newsletter">
+            <p class="section-label">LIMITED DEALS</p>
+            <h2>Become a member and get 10% off of your first purchase</h2>
+            <form class="newsletter-form">
+                <input type="email" placeholder="Enter your email here" class="email-input">
+                <button type="submit" class="btn-submit">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                        <rect x="2" y="4" width="20" height="16" rx="2" stroke="#2F241F" stroke-width="2"/>
+                        <path d="M2 7L12 13L22 7" stroke="#2F241F" stroke-width="2"/>
+                    </svg>
+                </button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <a href="index.html" class="footer-logo">
+            <img src="images/logo.png" alt="Dekoor Logo">
+        </a>
+        
+        <div class="footer-content">
+            <div class="footer-brand">
+                <p class="footer-description">Dekoor is a furniture company created to fulfill the needs of family with aesthetic feeling in their furniture. Always pay attention to details and give clear communication for the customers. Priority of our design is comfortability.</p>
+            </div>
+            <div class="footer-links">
+                <div class="footer-column">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Shipping & Returns</a></li>
+                        <li><a href="#">Care guide</a></li>
+                        <li><a href="#">Redeem warranty</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Social Media</h4>
+                    <ul>
+                        <li><a href="#">Instagram</a></li>
+                        <li><a href="#">Facebook</a></li>
+                        <li><a href="#">Twitter</a></li>
+                        <li><a href="#">TikTok</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>About Us</h4>
+                    <ul>
+                        <li><a href="pages/about.html">Our story</a></li>
+                        <li><a href="#">Designer</a></li>
+                        <li><a href="#">Craftmanship</a></li>
+                        <li><a href="#">Sustainability</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
